@@ -1,0 +1,41 @@
+# General OS files
+.DS_Store
+.DS_Store?
+.AppleDouble
+.LSOverride
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editor directories and files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.orig
+*~
+
+# Environment files
+.env
+.env.*
+.envrc
+
+# Logs
+*.log
+logs/
+
+# PIDs
+*.pid
+*.seed
+*.pid.lock
+
+# Temporary files
+.tmp/
+tmp/
+.temp/
+temp/
+*.tmp
+*.bak
